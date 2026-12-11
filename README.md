@@ -1,2 +1,2 @@
 # ov-tycoon-transport-simulator
-Ov-Tycoon briwsergame
+Ov-Tycoon browsergame
