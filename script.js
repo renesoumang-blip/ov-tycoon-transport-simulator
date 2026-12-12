@@ -13,7 +13,8 @@ function updateGame() {
     document.getElementById("money").textContent =
         "€" + game.money;
 
-document.getElementById("balance").textContent = "€" + game.money;
+document.getElementById("balance").textContent = 
+       "€" + game.money;
    
 
  document.getElementById("ships").textContent =
