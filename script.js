@@ -14,7 +14,9 @@ function updateGame() {
         "€" + game.money;
 
 document.getElementById("balance").textContent = "€" + game.money;
-    document.getElementById("ships").textContent =
+   
+
+ document.getElementById("ships").textContent =
         game.ships;
 
     document.getElementById("concessions").textContent =
